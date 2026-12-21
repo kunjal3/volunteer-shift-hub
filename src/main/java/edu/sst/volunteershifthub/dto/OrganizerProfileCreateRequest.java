@@ -1,0 +1,11 @@
+package edu.sst.volunteershifthub.dto;
+
+import jakarta.validation.constraints.*;
+import java.util.Set;
+
+public record OrganizerProfileCreateRequest(
+    @NotBlank String organizationName,
+    @NotBlank @Email String email,
+    @NotBlank String mission,
+    @NotEmpty Set<@NotBlank String> causes
+) {}
